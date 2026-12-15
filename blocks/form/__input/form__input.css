@@ -1,0 +1,31 @@
+.form__input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: 0;
+  background-color: #ffffff;
+  font: inherit;
+  font-size: 18px;
+  line-height: 25px;
+  color: #000000;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.form__input::-webkit-input-placeholder {
+  color: #9b9b9b;
+}
+
+.form__input::-moz-placeholder {
+  color: #9b9b9b;
+}
+
+.form__input::placeholder {
+  color: #9b9b9b;
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: #2f80ed;
+}

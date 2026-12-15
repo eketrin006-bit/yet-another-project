@@ -1,0 +1,18 @@
+.form__submit {
+  align-self: flex-start;
+  margin-top: 40px;
+  padding: 16px 48px;
+  border: 0;
+  background-color: #2f80ed;
+  font: inherit;
+  font-size: 24px;
+  line-height: 34px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.form__submit:focus-visible {
+  outline: 2px solid #1f1f1f;
+  outline-offset: 3px;
+}

@@ -18,26 +18,18 @@
 
 ## Технологии
 
-- HTML5 с семантической разметкой (`header`, `main`, `section`, `footer`, заголовки `h1`–`h3`);
-- CSS3: Flexbox, Grid, `@keyframes`, `transform`, `clip-path`, `object-fit`;
-- методология БЭМ, файловая структура Nested;
-- `normalize.css`;
-- шрифт Inter (лицензия SIL OFL, файлы в `fonts/`).
+- HTML
+- CSS
+- БЭМ
 
 ## Структура проекта
 
-```
-├── blocks/            блоки по Nested БЭМ
-│   └── header/
-│       ├── header.css
-│       ├── __title/header__title.css
-│       └── ...
-├── pages/index.css    точка входа, подключает все блоки через @import
-├── fonts/             файлы шрифта Inter и fonts.css
-├── vendor/            normalize.css
-├── images/            изображения и логотипы
-└── index.html
-```
+- `index.html`: главная страница
+- `blocks/`: стили блоков по БЭМ
+- `pages/`: стили страницы
+- `images/`: изображения
+- `fonts/`: шрифты
+- `vendor/`: сторонние файлы
 
 ## Планы по доработке
 
@@ -47,8 +39,6 @@
 - Добавить `loading="lazy"` для `iframe` и изображений ниже первого экрана, чтобы ускорить первую отрисовку.
 - Проверить страницу вручную в Safari и Firefox, а затем отправлять форму на сервер (заменить `action="#"` на настоящий адрес обработчика), чтобы комментарии доходили до автора.
 
-
-Сайт: https://eketrin006-bit.github.io/yet-another-project/
 
 
 Сайт: https://eketrin006-bit.github.io/yet-another-project/
